@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 940fee4abd0e09b6bf513b5e7526d3c242bd31c7
+source-git-commit: da33730943944b81c0ff6c9070eb6ba9b524e0e3
 workflow-type: tm+mt
-source-wordcount: '341'
-ht-degree: 3%
+source-wordcount: '130'
+ht-degree: 16%
 ---
 # Elenco risorse [!DNL Marketo Measure] {#marketo-measure-resource-list}
 
@@ -57,46 +57,4 @@ Di seguito sono riportati vari collegamenti ad articoli/video pertinenti per aiu
 
 ## Video {#videos}
 
-Ecco un paio di video che ti aiutano a imparare a usare la velocità:
-
-* [[!DNL Marketo Measure] Corso di formazione introduttivo](https://share.vidyard.com/watch/Pb4DuWJwtFgw3jUBDGneb4?) (22 minuti)
-* [[!DNL Marketo Measure] Generazione di rapporti in SFDC](https://experienceleague.adobe.com/docs/marketo-learn/tutorials/overview.html?lang=it) (30-45 minuti)
-
-**[[!DNL Marketo Measure] 101](https://experienceleague.adobe.com/docs/marketo-learn/tutorials/overview.html?lang=it) (~30 minuti)**
-
-Questa serie di corsi è progettata come introduzione generale ai concetti di base che è necessario conoscere per padroneggiare [!DNL Marketo Measure]. Fornisce un&#39;introduzione al concetto di attribuzione, a ciò che [!DNL Marketo Measure] fa come strumento e al framework generale sul quale [!DNL Marketo Measure] opera.
-
-Argomenti trattati:
-
-* Cos’è l’attribuzione
-* Cos&#39;è [!DNL Marketo Measure]
-* Dati [!DNL Marketo Measure]
-* Punti di contatto
-* Modelli di attribuzione
-
-**[[!DNL Marketo Measure] Generazione di rapporti in SFDC](https://experienceleague.adobe.com/docs/marketo-learn/tutorials/overview.html?lang=it) (30-45 minuti)**
-
-Questa serie di corsi è stata progettata come introduzione ai report azionari [!DNL Marketo Measure] installati in Salesforce. Questi report fungono da base per la maggior parte dei report che esegui con i dati di [!DNL Marketo Measure].
-
-Argomenti trattati:
-
-* Rapporto Lead per ID
-* Rapporto Lead per canale
-* Report lead/contatti ([!DNL Marketo Measure] persone) per ID
-* Report lead/contatti ([!DNL Marketo Measure] persone) per canale
-* Rapporto Opportunità per ID
-* Rapporto Opportunità per canale
-
-**[Gestione canali](https://experienceleague.adobe.com/docs/marketo-learn/tutorials/overview.html?lang=it)**
-
-Questo corso illustra vari modi per personalizzare [!DNL Marketo Measure] in termini di tracciamento online e offline. Questo corso è più avanzato e potrebbe non essere pertinente per tutti gli utenti.
-
-Argomenti trattati:
-
-* Configurazione canale online
-* Creazione e modifica di regole del canale online
-* Mappatura di [!DNL Salesforce] campagne su canali
-* Campi membro campagna e campagna
-* Gestione dei canali offline
-
-Ecco tutti i [video di E-Learning per principianti](https://experienceleague.adobe.com/docs/marketo-learn/tutorials/overview.html?lang=it).
+Visita il [sito dei tutorial](https://experienceleague.adobe.com/it/docs/marketo-measure-learn/tutorials/overview){target="_blank"} per approfondire diversi argomenti video e scoprire come ottenere il massimo da Adobe Marketo Measure.
